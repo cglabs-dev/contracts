@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "declaration": true,
+    "stripInternal": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "isolatedDeclarations": true,
+    "noEmitOnError": true,
+    "strict": true
+  }
+}
